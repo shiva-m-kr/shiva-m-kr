@@ -2,9 +2,9 @@
 
 <p align="center">
   <img
-    src="https://user-images.githubusercontent.com/74038190/212750337-1a2e8f6b-c1cb-4e58-9a2d-99f1ef6d4d52.gif"
+    src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif"
     width="100%"
-    alt="Animated developer-themed coding banner"
+    alt="Animated coding header"
   />
 </p>
 
@@ -277,6 +277,30 @@ A personal execution platform focused on turning long-term goals into consistent
 
 ![LeetCode](https://img.shields.io/badge/LeetCode-700%2B%20Problems%20%7C%201700%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![CodeChef](https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
+
+</div>
+
+---
+
+## 💻 LeetCode Stats
+
+<div align="center">
+
+<!-- Replace LEETCODE_USERNAME with your exact LeetCode username. -->
+<a href="https://leetcode.com/u/LEETCODE_USERNAME/">
+  <img
+    src="https://img.shields.io/badge/LeetCode-700%2B%20Problems%20Solved%20%7C%201700%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+    alt="LeetCode: 700+ problems solved and 1700+ rating"
+  />
+</a>
+
+<br/><br/>
+
+<img
+  src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&font=Nunito&ext=heatmap"
+  width="100%"
+  alt="LeetCode statistics, solved-question counter and submission heatmap"
+/>
 
 </div>
 
