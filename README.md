@@ -39,6 +39,13 @@
     />
   </a>
 
+  <a href="https://leetcode.com/u/Shiva_m_kr/">
+    <img
+      src="https://img.shields.io/badge/LeetCode-Shiva__m__kr-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+      alt="LeetCode Profile"
+    />
+  </a>
+
   <a href="https://shiva-dev-1.onrender.com/">
     <img
       src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"
@@ -87,7 +94,7 @@ const shivam = {
 * 👯 **Open To:** Software Development Internships and meaningful engineering collaborations
 * 💡 **Ask Me About:** React, Node.js, Express, REST APIs, MongoDB, PostgreSQL, Socket.IO and DSA
 * 🎓 **Education:** B.Tech in Computer Science & Engineering, Guru Ghasidas Vishwavidyalaya (2023–2027) · CGPA: 8.21/10
-* 🏆 **Highlights:** 700+ LeetCode problems solved · 1700+ LeetCode rating · 3-Star CodeChef · Codeforces Pupil · HackOMania 2K25 Finalist
+* 🏆 **Highlights:** LeetCode problem-solving and contest stats are shown live below · 3-Star CodeChef · Codeforces Pupil · HackOMania 2K25 Finalist
 * ⚡ **Fun Fact:** I enjoy turning an idea into a working product and understanding the engineering decisions behind it.
 
 <br clear="right"/>
@@ -215,14 +222,16 @@ A personal execution platform focused on turning long-term goals into consistent
 
 <div align="center">
 
-![LeetCode](https://img.shields.io/badge/LeetCode-700%2B%20Solved%20%7C%201700%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img src="https://img.shields.io/badge/LeetCode-Live%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+</a>
 ![CodeChef](https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
 ![Codeforces](https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
 ![HackOMania](https://img.shields.io/badge/HackOMania%202K25-Finalist-6366F1?style=for-the-badge)
 
 </div>
 
-- **LeetCode:** 700+ problems solved and a rating above 1700.
+- **LeetCode:** Live solved-question totals, difficulty breakdown, contest rating history and submission heatmap are displayed in the dynamic cards below.
 - **CodeChef:** 3-Star; achieved a contest rank of 757.
 - **Codeforces:** Pupil, with a peak rating of 1238.
 - **HackOMania 2K25:** Finalist.
@@ -275,7 +284,9 @@ A personal execution platform focused on turning long-term goals into consistent
   />
 </a>
 
-![LeetCode](https://img.shields.io/badge/LeetCode-700%2B%20Problems%20%7C%201700%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img src="https://img.shields.io/badge/LeetCode-Shiva__m__kr-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+</a>
 ![CodeChef](https://img.shields.io/badge/CodeChef-3%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
 
 </div>
@@ -286,21 +297,45 @@ A personal execution platform focused on turning long-term goals into consistent
 
 <div align="center">
 
-<!-- Replace LEETCODE_USERNAME with your exact LeetCode username. -->
-<a href="https://leetcode.com/u/LEETCODE_USERNAME/">
+<a href="https://leetcode.com/u/Shiva_m_kr/">
   <img
-    src="https://img.shields.io/badge/LeetCode-700%2B%20Problems%20Solved%20%7C%201700%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-    alt="LeetCode: 700+ problems solved and 1700+ rating"
+    src="https://img.shields.io/badge/LeetCode-Shiva__m__kr-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+    alt="Open my LeetCode profile"
   />
 </a>
 
 <br/><br/>
 
-<img
-  src="https://leetcard.jacoblin.cool/shiva__m_kr?theme=dark&font=Nunito&ext=heatmap"
-  width="100%"
-  alt="LeetCode statistics, solved-question counter and submission heatmap"
-/>
+<!-- Live LeetCode totals and Easy / Medium / Hard breakdown. -->
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img
+    src="https://leetcard.jacoblin.cool/Shiva_m_kr?theme=dark&font=Nunito&cache=0"
+    width="100%"
+    alt="Live LeetCode solved-question count, difficulty breakdown and ranking"
+  />
+</a>
+
+<br/><br/>
+
+<!-- Live contest rating history. -->
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img
+    src="https://leetcard.jacoblin.cool/Shiva_m_kr?theme=dark&font=Nunito&ext=contest&cache=0"
+    width="100%"
+    alt="Live LeetCode contest rating history"
+  />
+</a>
+
+<br/><br/>
+
+<!-- Live submission activity heatmap (past 52 weeks). -->
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img
+    src="https://leetcard.jacoblin.cool/Shiva_m_kr?theme=dark&font=Nunito&ext=heatmap&cache=0"
+    width="100%"
+    alt="Live LeetCode submission activity heatmap"
+  />
+</a>
 
 </div>
 
@@ -321,6 +356,13 @@ A personal execution platform focused on turning long-term goals into consistent
   <img
     src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"
     alt="Codeforces"
+  />
+</a>
+
+<a href="https://leetcode.com/u/Shiva_m_kr/">
+  <img
+    src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+    alt="LeetCode"
   />
 </a>
 
