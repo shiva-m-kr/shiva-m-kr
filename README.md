@@ -297,23 +297,11 @@ A personal execution platform focused on turning long-term goals into consistent
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Shiva_m_kr/">
-  <img
-    src="https://img.shields.io/badge/LeetCode-Shiva__m__kr-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-    alt="Open my LeetCode profile"
-  />
-</a>
 
 <br/><br/>
 
 <!-- Live LeetCode totals and Easy / Medium / Hard breakdown. -->
-<a href="https://leetcode.com/u/Shiva_m_kr/">
-  <img
-    src="https://leetcard.jacoblin.cool/Shiva_m_kr?theme=dark&font=Nunito&cache=0"
-    width="100%"
-    alt="Live LeetCode solved-question count, difficulty breakdown and ranking"
-  />
-</a>
+
 
 <br/><br/>
 
