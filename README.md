@@ -297,7 +297,7 @@ A personal execution platform focused on turning long-term goals into consistent
 <br/><br/>
 
 <img
-  src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&font=Nunito&ext=heatmap"
+  src="https://leetcard.jacoblin.cool/shiva__m_kr?theme=dark&font=Nunito&ext=heatmap"
   width="100%"
   alt="LeetCode statistics, solved-question counter and submission heatmap"
 />
